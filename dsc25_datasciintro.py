@@ -1,0 +1,48 @@
+import numpy as np
+a=np.array([1,4,9,1,78,1,3,4])
+b=np.array([3,6,2,8,23,7,3,5])
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a**2)
+print(b**2)
+print(np.sqrt(a))
+print(np.sqrt(b))
+print(np.log(a))
+print(np.log(b))
+print(np.exp(a))
+print(np.exp(b))
+print(np.mean(a))
+print(np.mean(b))
+print(np.median(a))
+print(np.median(b))
+print(np.max(a))
+print(np.max(b))
+print(np.std(a))
+print(np.std(b))
+print(np.var(a))
+print(np.var(b))
+c=np.array([[2,4],
+            [3,8]])
+d=np.array([[5,3],
+            [1,4]])
+e = np.array([[2, 1],[5, 3]])
+
+f = np.array([5, 13])
+
+solution = np.linalg.solve(e, f)
+print(c+d)
+print(c@d)
+print(np.transpose(c))
+print(np.transpose(d))
+print(solution)
+print(c.dtype)
+print(c.shape)
+print(c.reshape(1,4))
+for x in c:
+    print(x)
+datatype=[("Name","S15"),("Class",int),("Height",float)]
+student=[("Bob",5,155),("Bill",7,134),("Bert",2,103),("Barry",12,160)]
+s=np.array(student,dtype=datatype)
+print(np.sort(s,order='Height'))
